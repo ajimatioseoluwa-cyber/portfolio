@@ -1,0 +1,168 @@
+body{
+    scroll-behavior: smooth;
+}
+.me{
+    box-shadow: 5px 5px 15px gold;
+    animation: bounce 5s infinite linear alternate;
+}
+.st{
+    animation: st 2s infinite linear alternate;
+}
+@keyframes st {
+     0%{
+        transform: translateY(0);
+    }
+    100%{
+        transform: translateY(-20px);
+    }
+}
+@keyframes bounce {
+    0%{
+        transform: translateY(0);
+    }
+    100%{
+        transform: translateY(-30px);
+    }
+}
+.blob{
+    transform: rotate(0deg);
+    animation: blob 10s infinite linear;
+    
+}
+@keyframes  blob{
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width:768px) {
+    
+}
+.navbar{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(15px);
+    opacity:0.9;
+}
+.box{
+    border: 2px solid gold;
+    height: auto;
+    padding: 50px;
+    border-radius: 200px 0px 200px 0px;
+}
+.nd{
+    animation: nd 2.5s infinite linear alternate;
+}
+@keyframes nd {
+     0%{
+        transform: translateY(0);
+    }
+    100%{
+        transform: translateY(-20px);
+    }
+}
+.rd{
+    animation: rd 3s infinite linear alternate;
+}
+@keyframes rd {
+     0%{
+        transform: translateY(0);
+    }
+    100%{
+        transform: translateY(-20px);
+    }
+}
+.th{
+    animation: th 3.5s infinite linear alternate;
+}
+@keyframes th {
+     0%{
+        transform: translateY(0);
+    }
+    100%{
+        transform: translateY(-20px);
+    }
+}
+.ths{
+    animation: ths 4s infinite linear alternate;
+}
+@keyframes ths {
+     0%{
+        transform: translateY(0);
+    }
+    100%{
+        transform: translateY(-20px);
+    }
+}
+.motherdiv4{
+  background-color: #4b0082;
+  height: auto;
+  align-content: center;
+}
+.rick{
+    animation: rickrolled 5s infinite linear alternate;
+}
+@keyframes rickrolled {
+    0%{
+        transform: translateX(0px);
+    }
+    100%{
+        transform: translateX(30px);
+    }
+}
+.card{
+    background-color: black;
+    height: auto;
+    border: 1px solid white;
+    animation: strut 2s infinite linear alternate;
+    width: auto;
+}
+@keyframes strut {
+    0%{
+        transform: translateY(0px);
+    }
+    100%{
+        transform: translateY(-30px);
+    }
+}
+.live{
+    color: gold;
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn{
+    width: 10vw;
+}
+.motherdiv3{
+    align-content: center;
+}
+.hov:active{
+    transition-duration: 0.2s;
+    transform: scale(0.9);
+}
+.hov{
+    margin-left: 10vw;
+}
+
+.motherdiv5{
+    color: white;
+    background-color: #4b0082;
+    height: 70vh;
+}
+body{
+    overflow-x: hidden;
+}
+.copyright{
+    font-size: small;
+    color: rgb(189, 189, 189);
+    padding: 30px;
+}
+.motherdiv7{
+    background-color: #4b0082;
+    height: auto;
+    padding-top: 50px;
+}
+hr{
+    color: wheat;
+}

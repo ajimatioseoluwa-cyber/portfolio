@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ose's portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="styling.css">
+    <style>
+        .nav-link:hover{
+            color: gold;
+            padding: 10px;
+            background-color: rgb(252, 238, 162);
+            box-shadow: 0px 10px 15px 2px rgb(250, 225, 86);
+        }
+        .nav-link{
+            border-radius: 20px;
+        }
+        .me{
+            position: relative;
+        }
+        .blob{
+            position: absolute;
+            right: 150px;
+            top: 70px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg d-flex justify-content-between" style="background: linear-gradient(90deg,#4b0082, gold);">
+<div class="container">
+    <div>
+        <a href="" class="navbar-brand"><img src="cropped copy.png" alt="" width="130vw"></a>
+    </div>
+    <button  class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarlinks">
+        <img src="material-symbols-light--menu.svg" width="40px" alt="">
+    </button>
+    <div class="collapse navbar-collapse" id="navbarlinks">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+                <a href="#home" class="nav-link text-purple-subtle fw-bold mx-3">Home</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#about" class="nav-link text-light mx-3">About</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#skills" class="nav-link text-light mx-3">Skills</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#projects" class="nav-link text-light mx-3">Projects</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#contact" class="nav-link text-light mx-3">Contact</a>
+            </li>
+        </ul>
+    </div>
+</div>
+    </nav>
+    <div class="motherdiv w-100 d-md-flex justify-content-center" id="home" style="background: linear-gradient(#4b0082); height: 140vh;">
+    <div class="left w-100">
+        <h1 class="fw-bold text-light pt-5 ps-5" style="font-size: 60px;">Hi, i'm Oseoluwa</h1>
+
+
+        <h1 class="d-inline ps-5" style="color: gold;">A Full stack <h1 class="d-inline" style="font-style: italic; background: linear-gradient(90deg, rgb(66, 1, 66),gold); -webkit-background-clip: text; -webkit-text-fill-color: transparent; opacity: 1.7; text-shadow: 0 5px 25px gold;">developer</h1>
+
+
+        <p class="ps-5 fw-bold mt-3" style="opacity: 0.7; color: #FFDEAD;">Crafting modern, resopnsive and user-friendly websites <br> with passion and precision</p>
+        <a href="#contact" class="nav-link text-center w-25 fw-medium ms-5 fs-4" style="color: #FFDEAD;">contact me</a>
+    </div>
+
+    <div class="right w-100">
+        <img src="blobyy.svg" alt="" style="width: 20vw;" class="blob d-none d-md-block">
+            <img src="Clipped_image_20251119_125335.png" width="300vw" class="rounded-circle mt-5 w-75 me" alt="" style="height: 70vh; margin-left: 0px;">
+    </div>
+</div>
+<div class="motherdiv2 w-100 d-flex justify-content-center" style="background-color: #4b0082; height: auto;" id="mother">
+    <div class="box w-75">
+        <center><span class="text-light fs-4 fw-bold" id="about" style="text-align: center;">About Me</span></center><br>
+        <span class="fw-medium" style="color: #FFDEAD;">Hi there! I'm a passionate and curious creator with a love for turning ideas into impactful digital experiences. Whether I'm designing sleek interfaces, writing clean code, or solving complex problems, I thrive on bringing creativity and precision together. <br> <br>
+
+I believe in continuous learning, collaboration, and building things that make people’s lives better. My journey has taken me through exciting projects—from personal websites to team-driven apps—and each one has taught me something new about design, development, and myself.</span>
+
+    </div>
+</div>
+
+<div class="motherdiv3 w-100 text-center" id="skills" style="height: 60vh;">
+    <span class="fw-bold fs-4">My skills <br> Technologies i have been working with:</span>
+    <div class="skills">
+<img src="html-removebg-preview.png" alt="" width="50vw" class="st" style="margin: 40px;">
+<img src="css-removebg-preview.png" alt="" width="50vw" class="nd" style="margin: 40px;">
+<img src="java-removebg-preview.png" alt="" width="50vw" class="rd" style="margin: 40px;">
+<img src="boot.jfif" alt="" width="50vw" class="th" style="margin: 40px;">
+<img src="github.png" alt="" width="50vw" class="ths" style="margin: 40px;">
+    </div>
+</div>
+
+<div class="motherdiv4 w-100 text-center " id="projects">
+<div class="fw-bold fs-4 text-warning">Projects i have worked on:</div>
+
+<div class="rick d-md-flex w-100">
+
+    <div class="card w-75 p-3 rounded-5 m-5">
+    <img src="vercel cred.jpg" alt="" class="w-100 rounded-4"><br>
+    <span class="fw-medium m-2 text-light">
+        The landing page of credpal fully responsive and user-friendly.
+    </span>
+    
+    <div class="d-flex gap-4 w-100">
+        <button class="btn btn-xs btn-secondary d-inline rounded-pill w-100"><a href="https://github.com/ajimatioseoluwa-cyber/credpal-clone" class="live"><img src="github.png" alt="" width="20vw"> Github</a></button>
+        <button class="btn btn-xs btn-primary d-inline rounded-pill w-100"><a href="https://credpal-clone.vercel.app/" class="live"><img src="solar--play-outline.svg" alt="" width="20vw"> Live Demo</a></button>
+    </div>
+    </div>
+    
+    <div class="card w-75 p-3 rounded-5 m-5">
+    <img src="backtoschpo.jpg" alt="" class="w-100 rounded-4"><br>
+    <span class="fw-medium m-2 text-light">
+        An intresting board game. A website constructed with HTML & CSS
+    </span>
+    
+    <div class="d-flex gap-4">
+        <button class="btn btn-xs btn-secondary d-inline rounded-pill w-100"><a href="https://github.com/ajimatioseoluwa-cyber/Final-assignment" class="live"><img src="github.png" alt="" width="20vw"> Github</a></button>
+        <button class="btn btn-xs btn-primary d-inline rounded-pill w-100"><a href="https://final-assignment-tawny.vercel.app/" class="live"><img src="solar--play-outline.svg" alt="" width="20vw"> Live Demo</a></button>
+    </div>
+    </div>
+
+
+    <div class="card w-75 p-3 rounded-5 m-5">
+    <img src="ludo.jpg" alt="" class="w-100 rounded-4" height="150vh"><br>
+    <span class="fw-medium m-2 text-light">
+        An intresting board game. A website constructed with HTML & CSS
+    </span>
+    
+    <div class="d-flex gap-4">
+        <button class="btn btn-xs btn-secondary d-inline rounded-pill w-100"><a href="https://github.com/ajimatioseoluwa-cyber/assignment-4" class="live"><img src="github.png" alt="" width="20vw"> Github</a></button>
+        <button class="btn btn-xs btn-primary d-inline rounded-pill w-100"><a href="https://assignment-4-beta-tan.vercel.app/" class="live"><img src="solar--play-outline.svg" alt="" width="20vw"> Live Demo</a></button>
+    </div>
+    </div>
+</div>
+</div>
+
+<div class="motherdiv5 w-100 text-center" id="contact">
+
+    <span class="fw-bold fs-4" style="color: gold;">contact me through:</span> <br>
+    <span class="fw-bold fs-4">click on the app image to redirect</span>
+    <div class="m-5">
+        <a href="https://x.com/AjmatiOse?t=1v_VrLvjBX4mVwjKmWPR5w&s=08"><img src="prime--twitter.svg" alt="" class="hov" width="50vw"></a>
+        <a href="http://t.me/Crismonmoon"><img src="logos--telegram.svg" alt="" class="hov" width="50vw"></a>
+        <a href="https://wa.me/qr/6HMCVH7CJYAFM1"><img src="logos--whatsapp-icon.svg" alt="" class="hov" width="50vw"></a>
+        <a href="mailto:ajimatioseoluwa5@gmail.com"><img src="logos--google-gmail.svg" alt="" class="hov" width="50vw"></a>
+    </div>
+    <p class="fw-medium fs-4">If the whatsapp link is not working: <br>
+        <img src="logos--whatsapp-icon.svg" alt="" width="50vw">: 09048276208
+    </p>
+</div>
+<div class="motherdiv7">
+    <hr>
+    <p class="copyright fw-medium text-secondary-subtle"><img src="copyright_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="" width="20vw"> 2025. All rights reserved</p>
+</div>
+
+
+ <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+</body>
+</html>
